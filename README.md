@@ -21,4 +21,4 @@ Java · Spring · Python · LangChain · LangGraph
 
 ## Contact
 
-[iroi3930@gmail.com](mailto:iroi3930@gmail.com) · [LinkedIn](https://www.linkedin.com/in/성현-김-b00a97359/)
+[iroi3930@gmail.com](mailto:iroi3930@gmail.com) · [LinkedIn](https://www.linkedin.com/in/thisismiru/)
